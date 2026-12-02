@@ -14,6 +14,7 @@ O estudo compara chatbots e configurações de IA com acesso gratuito registrado
 ## Dashboard interativo
 
 [**Acessar o dashboard no Tableau Public**](https://public.tableau.com/app/profile/lucas.vargas5580/viz/ChatbotsdeIAemavaliaesdeTI/ChatbotsdeIAemavaliaesdeTI#3)
+[**Acessar a apresentação em PowerPoint**](https://docs.google.com/presentation/d/13IU2I9rlyU-sGGVye426o-CFAVF8FTPF/edit?usp=sharing&ouid=110896198557436563734&rtpof=true&sd=true)
 
 Indicadores, filtros por teste, participante e matéria, comparações e gráficos de completude.
 
