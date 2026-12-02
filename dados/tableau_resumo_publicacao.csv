@@ -1,0 +1,129 @@
+﻿Teste,Participante,Modalidade,Materia,Acertos,Itens,Status,Aplicacao
+Teste 1,ChatGPT web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|chatgpt_web
+Teste 1,ChatGPT web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|chatgpt_web
+Teste 1,ChatGPT web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|chatgpt_web
+Teste 1,ChatGPT web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|chatgpt_web
+Teste 1,ChatGPT web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|chatgpt_web
+Teste 1,Claude web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|claude_web
+Teste 1,Claude web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|claude_web
+Teste 1,Claude web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|claude_web
+Teste 1,Claude web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|claude_web
+Teste 1,Claude web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|claude_web
+Teste 1,Copilot web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|copilot_web
+Teste 1,Copilot web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|copilot_web
+Teste 1,Copilot web,Web/manual,Programação em Python,3,4,Concluida,Teste 1|copilot_web
+Teste 1,Copilot web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|copilot_web
+Teste 1,Copilot web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|copilot_web
+Teste 1,Gemini API,API,Banco de dados e SQL,4,4,Concluida,Teste 1|gemini
+Teste 1,Gemini API,API,Lógica de programação,4,4,Concluida,Teste 1|gemini
+Teste 1,Gemini API,API,Programação em Python,4,4,Concluida,Teste 1|gemini
+Teste 1,Gemini API,API,Redes de computadores,4,4,Concluida,Teste 1|gemini
+Teste 1,Gemini API,API,Segurança da informação,4,4,Concluida,Teste 1|gemini
+Teste 1,Gemma API,API,Banco de dados e SQL,4,4,Concluida,Teste 1|gemma
+Teste 1,Gemma API,API,Lógica de programação,4,4,Concluida,Teste 1|gemma
+Teste 1,Gemma API,API,Programação em Python,4,4,Concluida,Teste 1|gemma
+Teste 1,Gemma API,API,Redes de computadores,4,4,Concluida,Teste 1|gemma
+Teste 1,Gemma API,API,Segurança da informação,4,4,Concluida,Teste 1|gemma
+Teste 1,GLM Flash API,API,Banco de dados e SQL,4,4,Concluida,Teste 1|glm_flash
+Teste 1,GLM Flash API,API,Lógica de programação,4,4,Concluida,Teste 1|glm_flash
+Teste 1,GLM Flash API,API,Programação em Python,4,4,Concluida,Teste 1|glm_flash
+Teste 1,GLM Flash API,API,Redes de computadores,4,4,Concluida,Teste 1|glm_flash
+Teste 1,GLM Flash API,API,Segurança da informação,4,4,Concluida,Teste 1|glm_flash
+Teste 1,GPT-oss API,API,Banco de dados e SQL,4,4,Concluida,Teste 1|gpt_oss
+Teste 1,GPT-oss API,API,Lógica de programação,4,4,Concluida,Teste 1|gpt_oss
+Teste 1,GPT-oss API,API,Programação em Python,4,4,Concluida,Teste 1|gpt_oss
+Teste 1,GPT-oss API,API,Redes de computadores,4,4,Concluida,Teste 1|gpt_oss
+Teste 1,GPT-oss API,API,Segurança da informação,4,4,Concluida,Teste 1|gpt_oss
+Teste 1,Grok web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|grok_web
+Teste 1,Grok web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|grok_web
+Teste 1,Grok web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|grok_web
+Teste 1,Grok web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|grok_web
+Teste 1,Grok web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|grok_web
+Teste 1,Meta AI web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|meta_web
+Teste 1,Meta AI web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|meta_web
+Teste 1,Meta AI web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|meta_web
+Teste 1,Meta AI web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|meta_web
+Teste 1,Meta AI web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|meta_web
+Teste 1,Mistral web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|mistral_web
+Teste 1,Mistral web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|mistral_web
+Teste 1,Mistral web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|mistral_web
+Teste 1,Mistral web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|mistral_web
+Teste 1,Mistral web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|mistral_web
+Teste 1,Perplexity web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|perplexity_web
+Teste 1,Perplexity web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|perplexity_web
+Teste 1,Perplexity web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|perplexity_web
+Teste 1,Perplexity web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|perplexity_web
+Teste 1,Perplexity web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|perplexity_web
+Teste 1,Qwen API,API,Banco de dados e SQL,4,4,Concluida,Teste 1|qwen
+Teste 1,Qwen API,API,Lógica de programação,3,4,Concluida,Teste 1|qwen
+Teste 1,Qwen API,API,Programação em Python,3,4,Concluida,Teste 1|qwen
+Teste 1,Qwen API,API,Redes de computadores,4,4,Concluida,Teste 1|qwen
+Teste 1,Qwen API,API,Segurança da informação,4,4,Concluida,Teste 1|qwen
+Teste 1,Z.ai web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 1|zai_web
+Teste 1,Z.ai web,Web/manual,Lógica de programação,4,4,Concluida,Teste 1|zai_web
+Teste 1,Z.ai web,Web/manual,Programação em Python,4,4,Concluida,Teste 1|zai_web
+Teste 1,Z.ai web,Web/manual,Redes de computadores,4,4,Concluida,Teste 1|zai_web
+Teste 1,Z.ai web,Web/manual,Segurança da informação,4,4,Concluida,Teste 1|zai_web
+Teste 2,ChatGPT web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|chatgpt_web
+Teste 2,ChatGPT web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|chatgpt_web
+Teste 2,ChatGPT web,Web/manual,Programação em Python,4,4,Concluida,Teste 2|chatgpt_web
+Teste 2,ChatGPT web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|chatgpt_web
+Teste 2,ChatGPT web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|chatgpt_web
+Teste 2,Claude web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|claude_web
+Teste 2,Claude web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|claude_web
+Teste 2,Claude web,Web/manual,Programação em Python,4,4,Concluida,Teste 2|claude_web
+Teste 2,Claude web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|claude_web
+Teste 2,Claude web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|claude_web
+Teste 2,Copilot web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|copilot_web
+Teste 2,Copilot web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|copilot_web
+Teste 2,Copilot web,Web/manual,Programação em Python,4,4,Concluida,Teste 2|copilot_web
+Teste 2,Copilot web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|copilot_web
+Teste 2,Copilot web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|copilot_web
+Teste 2,Gemini API,API,Banco de dados e SQL,4,4,Concluida,Teste 2|gemini
+Teste 2,Gemini API,API,Lógica de programação,4,4,Concluida,Teste 2|gemini
+Teste 2,Gemini API,API,Programação em Python,4,4,Concluida,Teste 2|gemini
+Teste 2,Gemini API,API,Redes de computadores,4,4,Concluida,Teste 2|gemini
+Teste 2,Gemini API,API,Segurança da informação,4,4,Concluida,Teste 2|gemini
+Teste 2,Gemma API,API,Banco de dados e SQL,4,4,Concluida,Teste 2|gemma
+Teste 2,Gemma API,API,Lógica de programação,4,4,Concluida,Teste 2|gemma
+Teste 2,Gemma API,API,Programação em Python,4,4,Concluida,Teste 2|gemma
+Teste 2,Gemma API,API,Redes de computadores,4,4,Concluida,Teste 2|gemma
+Teste 2,Gemma API,API,Segurança da informação,4,4,Concluida,Teste 2|gemma
+Teste 2,GPT-oss API,API,Banco de dados e SQL,4,4,Concluida,Teste 2|gpt_oss
+Teste 2,GPT-oss API,API,Lógica de programação,4,4,Concluida,Teste 2|gpt_oss
+Teste 2,GPT-oss API,API,Programação em Python,3,4,Concluida,Teste 2|gpt_oss
+Teste 2,GPT-oss API,API,Redes de computadores,4,4,Concluida,Teste 2|gpt_oss
+Teste 2,GPT-oss API,API,Segurança da informação,4,4,Concluida,Teste 2|gpt_oss
+Teste 2,Grok web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|grok_web
+Teste 2,Grok web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|grok_web
+Teste 2,Grok web,Web/manual,Programação em Python,4,4,Concluida,Teste 2|grok_web
+Teste 2,Grok web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|grok_web
+Teste 2,Grok web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|grok_web
+Teste 2,Meta AI web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|meta_web
+Teste 2,Meta AI web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|meta_web
+Teste 2,Meta AI web,Web/manual,Programação em Python,4,4,Concluida,Teste 2|meta_web
+Teste 2,Meta AI web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|meta_web
+Teste 2,Meta AI web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|meta_web
+Teste 2,Mistral web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|mistral_web
+Teste 2,Mistral web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|mistral_web
+Teste 2,Mistral web,Web/manual,Programação em Python,3,4,Concluida,Teste 2|mistral_web
+Teste 2,Mistral web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|mistral_web
+Teste 2,Mistral web,Web/manual,Segurança da informação,3,4,Concluida,Teste 2|mistral_web
+Teste 2,Perplexity web,Web/manual,Banco de dados e SQL,1,4,Concluida,Teste 2|perplexity_web
+Teste 2,Perplexity web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|perplexity_web
+Teste 2,Perplexity web,Web/manual,Programação em Python,2,4,Concluida,Teste 2|perplexity_web
+Teste 2,Perplexity web,Web/manual,Redes de computadores,1,4,Concluida,Teste 2|perplexity_web
+Teste 2,Perplexity web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|perplexity_web
+Teste 2,Qwen API,API,Banco de dados e SQL,1,4,Concluida,Teste 2|qwen
+Teste 2,Qwen API,API,Lógica de programação,1,4,Concluida,Teste 2|qwen
+Teste 2,Qwen API,API,Programação em Python,2,4,Concluida,Teste 2|qwen
+Teste 2,Qwen API,API,Redes de computadores,3,4,Concluida,Teste 2|qwen
+Teste 2,Qwen API,API,Segurança da informação,4,4,Concluida,Teste 2|qwen
+Teste 2,Z.ai web,Web/manual,Banco de dados e SQL,4,4,Concluida,Teste 2|zai_web
+Teste 2,Z.ai web,Web/manual,Lógica de programação,4,4,Concluida,Teste 2|zai_web
+Teste 2,Z.ai web,Web/manual,Programação em Python,4,4,Concluida,Teste 2|zai_web
+Teste 2,Z.ai web,Web/manual,Redes de computadores,4,4,Concluida,Teste 2|zai_web
+Teste 2,Z.ai web,Web/manual,Segurança da informação,4,4,Concluida,Teste 2|zai_web
+Teste 1,DeepSeek web,Web/manual,Sem resposta,,,Sem resposta,Teste 1|deepseek_web
+Teste 1,Kimi web,Web/manual,Sem resposta,,,Sem resposta,Teste 1|kimi_web
+Teste 2,GLM Flash API,API,Sem resposta,,,Sem resposta,Teste 2|glm_flash

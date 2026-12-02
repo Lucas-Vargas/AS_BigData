@@ -1,0 +1,11 @@
+﻿teste_id,teste,categoria,acertos,avaliados,percentual_acertos
+1,Teste 1,Banco de dados e SQL,52.0,52,100.0
+1,Teste 1,Lógica de programação,51.0,52,98.07692307692308
+1,Teste 1,Programação em Python,50.0,52,96.15384615384616
+1,Teste 1,Redes de computadores,52.0,52,100.0
+1,Teste 1,Segurança da informação,52.0,52,100.0
+2,Teste 2,Banco de dados e SQL,42.0,48,87.5
+2,Teste 2,Lógica de programação,45.0,48,93.75
+2,Teste 2,Programação em Python,42.0,48,87.5
+2,Teste 2,Redes de computadores,44.0,48,91.66666666666667
+2,Teste 2,Segurança da informação,47.0,48,97.91666666666667

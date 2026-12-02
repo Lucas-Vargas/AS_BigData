@@ -1,0 +1,13 @@
+﻿participante_id,acertos_teste_1,acertos_teste_2,nome_curto,delta_pp
+chatgpt_web,20.0,20.0,ChatGPT web,0.0
+claude_web,20.0,20.0,Claude web,0.0
+copilot_web,19.0,20.0,Copilot web,5.0
+gemini,20.0,20.0,Gemini API,0.0
+gemma,20.0,20.0,Gemma API,0.0
+gpt_oss,20.0,19.0,GPT-oss API,-5.0
+grok_web,20.0,20.0,Grok web,0.0
+meta_web,20.0,20.0,Meta AI web,0.0
+mistral_web,20.0,18.0,Mistral web,-10.0
+perplexity_web,20.0,12.0,Perplexity web,-40.0
+qwen,18.0,11.0,Qwen API,-35.0
+zai_web,20.0,20.0,Z.ai web,0.0

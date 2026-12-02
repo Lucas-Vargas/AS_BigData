@@ -1,0 +1,29 @@
+﻿teste_id,teste,participante_id,nome_curto,participante,modalidade,modelo_documentado,status,acertos,itens_avaliados,percentual_acertos,resposta_completa,tempo_aplicacao_s,modo_raciocinio_pesquisa
+1,Teste 1,chatgpt_web,ChatGPT web,ChatGPT (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Think
+1,Teste 1,claude_web,Claude web,Claude (Web/manual),Web/manual,Sonnet 5.5,concluida,20.0,20,100.0,1,,Esforço extra
+1,Teste 1,copilot_web,Copilot web,Copilot (Web/manual),Web/manual,Não informado,concluida,19.0,20,95.0,1,,Opção não fornecida pela plataforma
+1,Teste 1,deepseek_web,DeepSeek web,DeepSeek (Web/manual),Web/manual,não registrado,falha_acesso,,0,,0,,não registrado
+1,Teste 1,gemini,Gemini API,Gemini 4 Hydrogen (API),API,gemini-4-hydrogen,concluida,20.0,20,100.0,1,6.1534,
+1,Teste 1,gemma,Gemma API,Gemma 4 31B (API Google),API,gemma-4-31b-it,concluida,20.0,20,100.0,1,85.8795,
+1,Teste 1,glm_flash,GLM Flash API,GLM-4.7-Flash (API Z.ai),API,glm-4.7-flash,concluida,20.0,20,100.0,1,40.7193,
+1,Teste 1,gpt_oss,GPT-oss API,GPT-oss-120B (API Groq),API,openai/gpt-oss-120b,concluida,20.0,20,100.0,1,4.7895,
+1,Teste 1,grok_web,Grok web,Grok (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Fast (unico gratuito)
+1,Teste 1,kimi_web,Kimi web,Kimi (Web/manual),Web/manual,K3.1 Pro,indisponivel_temporariamente,,0,,0,,High
+1,Teste 1,meta_web,Meta AI web,Meta AI (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Opção não fornecida pela plataforma
+1,Teste 1,mistral_web,Mistral web,Mistral / Le Chat (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Think
+1,Teste 1,perplexity_web,Perplexity web,Perplexity (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Opção não fornecida pela plataforma
+1,Teste 1,qwen,Qwen API,Qwen3.8-27B (API Groq),API,qwen/qwen3.8-27b,concluida,18.0,20,90.0,1,0.5801,
+1,Teste 1,zai_web,Z.ai web,Z.ai Chat (Web/manual),Web/manual,GLM-5.4,concluida,20.0,20,100.0,1,,Effort Max
+2,Teste 2,chatgpt_web,ChatGPT web,ChatGPT (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Think
+2,Teste 2,claude_web,Claude web,Claude (Web/manual),Web/manual,Sonnet 5.5,concluida,20.0,20,100.0,1,,Esforço extra
+2,Teste 2,copilot_web,Copilot web,Copilot (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Não informado
+2,Teste 2,gemini,Gemini API,Gemini 4 Hydrogen (API),API,gemini-4-hydrogen,concluida,20.0,20,100.0,1,37.7079,
+2,Teste 2,gemma,Gemma API,Gemma 4 31B (API Google),API,gemma-4-31b-it,concluida,20.0,20,100.0,1,271.507,
+2,Teste 2,glm_flash,GLM Flash API,GLM-4.7-Flash (API Z.ai),API,glm-4.7-flash,servico_indisponivel,,0,,0,0.6225,
+2,Teste 2,gpt_oss,GPT-oss API,GPT-oss-120B (API Groq),API,openai/gpt-oss-120b,concluida,19.0,20,95.0,1,23.2037,
+2,Teste 2,grok_web,Grok web,Grok (Web/manual),Web/manual,Grok 4.7,concluida,20.0,20,100.0,1,,Extra high
+2,Teste 2,meta_web,Meta AI web,Meta AI (Web/manual),Web/manual,Não informado,concluida,20.0,20,100.0,1,,Não informado
+2,Teste 2,mistral_web,Mistral web,Mistral / Le Chat (Web/manual),Web/manual,Não informado,concluida,18.0,20,90.0,1,,Think
+2,Teste 2,perplexity_web,Perplexity web,Perplexity (Web/manual),Web/manual,Não informado,concluida,12.0,20,60.0,1,,Search
+2,Teste 2,qwen,Qwen API,Qwen3.8-27B (API Groq),API,qwen/qwen3.8-27b,concluida,11.0,20,55.0,1,0.6911,
+2,Teste 2,zai_web,Z.ai web,Z.ai Chat (Web/manual),Web/manual,GLM-5.3.Flash,concluida,20.0,20,100.0,1,,Max

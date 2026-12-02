@@ -1,0 +1,3 @@
+﻿Participante,Falhas,Conclusoes,HTTP,Codigo,Nota
+Gemini API,5,1,503,,20/20
+GLM Flash API,7,0,429,1305,Sem resposta

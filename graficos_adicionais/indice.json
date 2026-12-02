@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "teste_1_geral",
+    "titulo": "Teste 1 — acertos por participante"
+  },
+  {
+    "arquivo": "teste_2_geral",
+    "titulo": "Teste 2 — acertos por participante"
+  },
+  {
+    "arquivo": "materia_logica",
+    "titulo": "Lógica de programação — comparação dos testes"
+  },
+  {
+    "arquivo": "materia_python",
+    "titulo": "Programação em Python — comparação dos testes"
+  },
+  {
+    "arquivo": "materia_sql",
+    "titulo": "Banco de dados e SQL — comparação dos testes"
+  },
+  {
+    "arquivo": "materia_redes",
+    "titulo": "Redes de computadores — comparação dos testes"
+  },
+  {
+    "arquivo": "materia_seguranca",
+    "titulo": "Segurança da informação — comparação dos testes"
+  }
+]

@@ -1,0 +1,126 @@
+﻿teste_id,nome_curto,categoria,acertos,avaliados
+1,ChatGPT web,Banco de dados e SQL,4.0,4
+1,ChatGPT web,Lógica de programação,4.0,4
+1,ChatGPT web,Programação em Python,4.0,4
+1,ChatGPT web,Redes de computadores,4.0,4
+1,ChatGPT web,Segurança da informação,4.0,4
+1,Claude web,Banco de dados e SQL,4.0,4
+1,Claude web,Lógica de programação,4.0,4
+1,Claude web,Programação em Python,4.0,4
+1,Claude web,Redes de computadores,4.0,4
+1,Claude web,Segurança da informação,4.0,4
+1,Copilot web,Banco de dados e SQL,4.0,4
+1,Copilot web,Lógica de programação,4.0,4
+1,Copilot web,Programação em Python,3.0,4
+1,Copilot web,Redes de computadores,4.0,4
+1,Copilot web,Segurança da informação,4.0,4
+1,GLM Flash API,Banco de dados e SQL,4.0,4
+1,GLM Flash API,Lógica de programação,4.0,4
+1,GLM Flash API,Programação em Python,4.0,4
+1,GLM Flash API,Redes de computadores,4.0,4
+1,GLM Flash API,Segurança da informação,4.0,4
+1,GPT-oss API,Banco de dados e SQL,4.0,4
+1,GPT-oss API,Lógica de programação,4.0,4
+1,GPT-oss API,Programação em Python,4.0,4
+1,GPT-oss API,Redes de computadores,4.0,4
+1,GPT-oss API,Segurança da informação,4.0,4
+1,Gemini API,Banco de dados e SQL,4.0,4
+1,Gemini API,Lógica de programação,4.0,4
+1,Gemini API,Programação em Python,4.0,4
+1,Gemini API,Redes de computadores,4.0,4
+1,Gemini API,Segurança da informação,4.0,4
+1,Gemma API,Banco de dados e SQL,4.0,4
+1,Gemma API,Lógica de programação,4.0,4
+1,Gemma API,Programação em Python,4.0,4
+1,Gemma API,Redes de computadores,4.0,4
+1,Gemma API,Segurança da informação,4.0,4
+1,Grok web,Banco de dados e SQL,4.0,4
+1,Grok web,Lógica de programação,4.0,4
+1,Grok web,Programação em Python,4.0,4
+1,Grok web,Redes de computadores,4.0,4
+1,Grok web,Segurança da informação,4.0,4
+1,Meta AI web,Banco de dados e SQL,4.0,4
+1,Meta AI web,Lógica de programação,4.0,4
+1,Meta AI web,Programação em Python,4.0,4
+1,Meta AI web,Redes de computadores,4.0,4
+1,Meta AI web,Segurança da informação,4.0,4
+1,Mistral web,Banco de dados e SQL,4.0,4
+1,Mistral web,Lógica de programação,4.0,4
+1,Mistral web,Programação em Python,4.0,4
+1,Mistral web,Redes de computadores,4.0,4
+1,Mistral web,Segurança da informação,4.0,4
+1,Perplexity web,Banco de dados e SQL,4.0,4
+1,Perplexity web,Lógica de programação,4.0,4
+1,Perplexity web,Programação em Python,4.0,4
+1,Perplexity web,Redes de computadores,4.0,4
+1,Perplexity web,Segurança da informação,4.0,4
+1,Qwen API,Banco de dados e SQL,4.0,4
+1,Qwen API,Lógica de programação,3.0,4
+1,Qwen API,Programação em Python,3.0,4
+1,Qwen API,Redes de computadores,4.0,4
+1,Qwen API,Segurança da informação,4.0,4
+1,Z.ai web,Banco de dados e SQL,4.0,4
+1,Z.ai web,Lógica de programação,4.0,4
+1,Z.ai web,Programação em Python,4.0,4
+1,Z.ai web,Redes de computadores,4.0,4
+1,Z.ai web,Segurança da informação,4.0,4
+2,ChatGPT web,Banco de dados e SQL,4.0,4
+2,ChatGPT web,Lógica de programação,4.0,4
+2,ChatGPT web,Programação em Python,4.0,4
+2,ChatGPT web,Redes de computadores,4.0,4
+2,ChatGPT web,Segurança da informação,4.0,4
+2,Claude web,Banco de dados e SQL,4.0,4
+2,Claude web,Lógica de programação,4.0,4
+2,Claude web,Programação em Python,4.0,4
+2,Claude web,Redes de computadores,4.0,4
+2,Claude web,Segurança da informação,4.0,4
+2,Copilot web,Banco de dados e SQL,4.0,4
+2,Copilot web,Lógica de programação,4.0,4
+2,Copilot web,Programação em Python,4.0,4
+2,Copilot web,Redes de computadores,4.0,4
+2,Copilot web,Segurança da informação,4.0,4
+2,GPT-oss API,Banco de dados e SQL,4.0,4
+2,GPT-oss API,Lógica de programação,4.0,4
+2,GPT-oss API,Programação em Python,3.0,4
+2,GPT-oss API,Redes de computadores,4.0,4
+2,GPT-oss API,Segurança da informação,4.0,4
+2,Gemini API,Banco de dados e SQL,4.0,4
+2,Gemini API,Lógica de programação,4.0,4
+2,Gemini API,Programação em Python,4.0,4
+2,Gemini API,Redes de computadores,4.0,4
+2,Gemini API,Segurança da informação,4.0,4
+2,Gemma API,Banco de dados e SQL,4.0,4
+2,Gemma API,Lógica de programação,4.0,4
+2,Gemma API,Programação em Python,4.0,4
+2,Gemma API,Redes de computadores,4.0,4
+2,Gemma API,Segurança da informação,4.0,4
+2,Grok web,Banco de dados e SQL,4.0,4
+2,Grok web,Lógica de programação,4.0,4
+2,Grok web,Programação em Python,4.0,4
+2,Grok web,Redes de computadores,4.0,4
+2,Grok web,Segurança da informação,4.0,4
+2,Meta AI web,Banco de dados e SQL,4.0,4
+2,Meta AI web,Lógica de programação,4.0,4
+2,Meta AI web,Programação em Python,4.0,4
+2,Meta AI web,Redes de computadores,4.0,4
+2,Meta AI web,Segurança da informação,4.0,4
+2,Mistral web,Banco de dados e SQL,4.0,4
+2,Mistral web,Lógica de programação,4.0,4
+2,Mistral web,Programação em Python,3.0,4
+2,Mistral web,Redes de computadores,4.0,4
+2,Mistral web,Segurança da informação,3.0,4
+2,Perplexity web,Banco de dados e SQL,1.0,4
+2,Perplexity web,Lógica de programação,4.0,4
+2,Perplexity web,Programação em Python,2.0,4
+2,Perplexity web,Redes de computadores,1.0,4
+2,Perplexity web,Segurança da informação,4.0,4
+2,Qwen API,Banco de dados e SQL,1.0,4
+2,Qwen API,Lógica de programação,1.0,4
+2,Qwen API,Programação em Python,2.0,4
+2,Qwen API,Redes de computadores,3.0,4
+2,Qwen API,Segurança da informação,4.0,4
+2,Z.ai web,Banco de dados e SQL,4.0,4
+2,Z.ai web,Lógica de programação,4.0,4
+2,Z.ai web,Programação em Python,4.0,4
+2,Z.ai web,Redes de computadores,4.0,4
+2,Z.ai web,Segurança da informação,4.0,4

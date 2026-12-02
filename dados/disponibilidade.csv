@@ -1,0 +1,40 @@
+﻿experimento,teste_id,nome_curto,status,tentativas
+coleta-01,1,ChatGPT web,concluida,1
+coleta-01,1,Claude web,concluida,1
+coleta-01,1,Copilot web,concluida,1
+coleta-01,1,DeepSeek web,falha_acesso,1
+coleta-01,1,GLM Flash API,concluida,1
+coleta-01,1,GLM Flash API,limite_de_cota,1
+coleta-01,1,GPT-oss API,concluida,1
+coleta-01,1,Gemini API,concluida,1
+coleta-01,1,Gemma API,concluida,1
+coleta-01,1,Gemma API,falha_http,3
+coleta-01,1,Grok web,concluida,1
+coleta-01,1,Kimi web,indisponivel_temporariamente,1
+coleta-01,1,Meta AI web,concluida,1
+coleta-01,1,Mistral API,cobranca_bloqueada,2
+coleta-01,1,Mistral web,concluida,1
+coleta-01,1,Perplexity web,concluida,1
+coleta-01,1,Qwen API,concluida,1
+coleta-01,1,Z.ai web,concluida,1
+teste-02,2,GLM Flash API,truncada,1
+teste-02,2,GPT-oss API,truncada,1
+teste-02,2,Gemini API,concluida,1
+teste-02,2,Gemma API,servico_indisponivel,1
+teste-02,2,Gemma API,truncada,1
+teste-02,2,Qwen API,concluida,1
+teste-02-ampliado,2,ChatGPT web,concluida,1
+teste-02-ampliado,2,Claude web,concluida,1
+teste-02-ampliado,2,Copilot web,concluida,1
+teste-02-ampliado,2,GLM Flash API,servico_indisponivel,7
+teste-02-ampliado,2,GPT-oss API,concluida,1
+teste-02-ampliado,2,Gemini API,concluida,1
+teste-02-ampliado,2,Gemini API,servico_indisponivel,5
+teste-02-ampliado,2,Gemma API,concluida,1
+teste-02-ampliado,2,Gemma API,servico_indisponivel,1
+teste-02-ampliado,2,Grok web,concluida,1
+teste-02-ampliado,2,Meta AI web,concluida,1
+teste-02-ampliado,2,Mistral web,concluida,1
+teste-02-ampliado,2,Perplexity web,concluida,1
+teste-02-ampliado,2,Qwen API,concluida,1
+teste-02-ampliado,2,Z.ai web,concluida,1
